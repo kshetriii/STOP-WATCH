@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #F11712, #0099F7); 
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh;
+}
+
+.stopwatch{
+    background-color: aqua;
+    padding: 30px 34px;
+    border-radius: 30px;
+}
+
+.timerDisplay{
+    font-size: 90px;
+    font-weight: 500;
+}
+
+.button{
+    margin-top: 200px;
+}
+
+.btn{
+    font-size: 20px;
+    /* background: none;
+    border: none; */
+    background: #1E1E1E;
+    border-radius: 10px;
+    color: white;
+    margin-inline: 25px;
+    cursor: pointer;
+    padding: 10px 14px;
+    font-weight: 600;
+}
